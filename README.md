@@ -1,8 +1,8 @@
 # Hi, I'm Harley Martins 👋
 
-### Junior Backend Developer | Java · PostgreSQL · REST APIs
+### Junior Backend Developer | Java · PHP · SQL · React.Js  
 
-📍 Nova Russas, Ceará, Brazil · 🌎 Open to remote work
+📍 Nova Russas, Ceará, Brazil 
 
 Backend developer with **3 years of experience** building and maintaining **production systems for public administration**, where data integrity and stability are non-negotiable. I work daily with **SQL, REST API integrations and legacy-to-modern codebases**, and I'm now channeling that experience into **Java backend development**, backed by a hands-on project in pure Java with OOP, Collections, custom exception handling and JUnit tests.
 
